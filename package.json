@@ -1,15 +1,30 @@
 {
-  "name": "server",
+  "name": "elite-ai-backend",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Backend API server for Elite AI Chat Application powered by Express and OpenAI API",
+  "main": "server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node server.js"
+    "start": "node server.js",
+    "dev": "node --watch server.js"
   },
-  "keywords": [],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Gautam696969/Elite_Backend.git"
+  },
+  "keywords": [
+    "express",
+    "openai",
+    "chatgpt",
+    "ai",
+    "backend",
+    "elite-ai"
+  ],
   "author": "",
   "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Gautam696969/Elite_Backend/issues"
+  },
+  "homepage": "https://github.com/Gautam696969/Elite_Backend#readme",
   "dependencies": {
     "cors": "^2.8.6",
     "dotenv": "^17.4.2",
